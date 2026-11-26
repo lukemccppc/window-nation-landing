@@ -1,0 +1,601 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Compare Gutter Guard Prices Near You | Top Gutter Brands</title>
+<meta name="description" content="Say goodbye to gutter cleaning. Compare free quotes from LeafGuard, LeafFilter, Gutter Helmet and more top gutter guard brands near you.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath d='M16 2 4 6v9c0 7.5 5.1 13.2 12 15 6.9-1.8 12-7.5 12-15V6z' fill='%23208d59'/%3E%3Cpath d='m10 16 4 4 8-8' stroke='%23fff' stroke-width='3' fill='none' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Mulish:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="img/hero.jpg">
+<style>
+:root{
+  --green:#208d59; --green-lt:rgba(32,141,89,.1);
+  --navy:#243F6A; --navy-dk:#192d4d; --navy-lt:#eef2f8;
+  --ink:#18212f; --muted:#5a6577; --line:#dfe5ee; --soft:#f5f7fa;
+  --radius:14px; --ff:"Mulish",system-ui,-apple-system,sans-serif; --shadow:0 18px 50px -18px rgba(16,30,55,.45);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:var(--ff);color:var(--ink);background:#fff;line-height:1.55;-webkit-font-smoothing:antialiased}
+img{max-width:100%;display:block}
+a{color:inherit}
+.wrap{max-width:1160px;margin:0 auto;padding:0 20px}
+h1,h2,h3{line-height:1.15;letter-spacing:-.02em}
+.eyebrow{display:inline-block;font-size:.78rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--green)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:.5rem;background:var(--green);color:#fff;border:0;border-radius:10px;font:700 1.05rem/1 var(--ff);padding:1.05rem 1.6rem;cursor:pointer;text-decoration:none;transition:background .15s,transform .15s,box-shadow .15s;box-shadow:0 6px 16px -6px rgba(32,141,89,.7)}
+.btn:hover{transform:translateY(-1px);box-shadow:0 10px 22px -8px rgba(32,141,89,.8)}
+.btn:active{transform:translateY(0)}
+.btn svg{width:18px;height:18px}
+.btn-block{width:100%}
+
+/* ---------- header ---------- */
+.site-header{background:#fff;border-bottom:1px solid var(--line);position:relative;z-index:5}
+.site-header .wrap{display:flex;align-items:center;justify-content:space-between;height:72px}
+.logo img{height:56px;width:auto}
+.header-badges{display:flex;gap:18px;font-size:.85rem;font-weight:600;color:var(--navy)}
+.header-badges span{display:flex;align-items:center;gap:6px}
+.header-badges svg{width:18px;height:18px;color:var(--green)}
+
+/* ---------- hero ---------- */
+.hero{position:relative;background:#000 url(img/hero.jpg) 70% 40%/cover no-repeat;color:#fff;overflow:hidden}
+.hero::before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(0,0,0,.85) 0%,rgba(0,0,0,.7) 45%,rgba(0,0,0,.4) 75%,rgba(0,0,0,.25) 100%)}
+.hero .wrap{position:relative;display:grid;grid-template-columns:1.1fr 1fr;gap:56px;align-items:center;padding-top:64px;padding-bottom:72px}
+.hero h1{font-size:clamp(2.2rem,4.5vw,3.5rem);font-weight:800;line-height:1.08;margin-bottom:16px}
+.hero .sub{font-size:1.15rem;line-height:1.45;color:#fff;max-width:540px}
+
+/* ---------- form card (matches /free-window-quote/) ---------- */
+.form-card{background:#fff;color:var(--ink);border-radius:18px;box-shadow:var(--shadow);overflow:hidden;scroll-margin-top:16px;width:100%;max-width:480px;justify-self:end}
+.fc-body{padding:30px 26px 4px}
+.qp-steps{display:flex;align-items:center;margin-bottom:22px}
+.qp-dot{flex:none;width:34px;height:34px;border-radius:50%;background:#B9C2CC;color:#fff;border:0;padding:0;font:800 14px var(--ff);display:grid;place-items:center;cursor:default;transition:background .2s,transform .12s}
+.qp-dot.is-active{background:var(--navy)}
+.qp-dot.is-done{background:var(--navy);cursor:pointer}
+.qp-dot.is-done:hover{background:var(--navy-dk)}
+.qp-line{flex:1;height:3px;background:#C7D0D9;margin:0 6px;border-radius:2px;transition:background .2s}
+.qp-line.is-active{background:var(--navy)}
+.step{display:none;animation:qcStepIn .32s ease}
+.step.active{display:block}
+@keyframes qcStepIn{from{opacity:0;transform:translateX(10px)}to{opacity:1;transform:none}}
+.fs-title{font-size:15px;font-weight:800;color:#1E2530;text-transform:uppercase;letter-spacing:.04em;margin-bottom:14px;text-align:center}
+.field{position:relative;margin-bottom:12px}
+.input{width:100%;min-height:52px;padding:13px 16px;border:1.5px solid #B7BFC8;border-radius:10px;font:500 16px var(--ff);color:var(--ink);background:#fff;outline:0;transition:border-color .18s,box-shadow .18s}
+.input::placeholder{color:#A6B3AC}
+.input:focus{border-color:var(--navy);box-shadow:0 0 0 3px rgba(36,63,106,.14)}
+.input.invalid{border-color:#d4483b}
+.err{display:none;color:#c23a2e;font-size:12.5px;font-weight:700;margin:-4px 0 12px}
+.err.show{display:block}
+.row2{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.btn-step{display:flex;align-items:center;justify-content:center;gap:8px;width:100%;border:0;border-radius:8px;background:var(--green);color:#fff;font:800 15px var(--ff);text-transform:uppercase;letter-spacing:.03em;padding:17px 18px;cursor:pointer;transition:transform .12s,box-shadow .18s;margin-top:4px}
+.btn-step:hover{box-shadow:0 8px 20px -8px rgba(32,141,89,.8)}
+.btn-step:active{transform:translateY(1px)}
+.btn-step:disabled{opacity:.7;cursor:wait}
+.back{background:none;border:0;color:var(--muted);font:600 13px var(--ff);cursor:pointer;margin-top:12px;display:inline-flex;align-items:center;gap:4px}
+.back:hover{color:var(--navy)}
+.trust-line{font-size:13px;color:var(--muted);padding:14px 20px 20px;text-align:center}
+
+.options{display:grid;gap:10px}
+.opt{display:flex;align-items:center;gap:12px;width:100%;min-height:52px;text-align:left;background:#fff;border:1.5px solid #B7BFC8;border-radius:10px;padding:13px 16px;font:700 15px var(--ff);color:var(--ink);cursor:pointer;transition:border-color .15s,background .15s}
+.opt:hover{border-color:var(--green);background:var(--green-lt)}
+.opt.selected{border-color:var(--green);background:var(--green-lt)}
+.opt .radio{flex:none;width:18px;height:18px;border-radius:50%;border:2px solid #B7BFC8;display:grid;place-items:center}
+.opt.selected .radio{border-color:var(--green)}
+.opt.selected .radio::after{content:"";width:8px;height:8px;border-radius:50%;background:var(--green)}
+
+.good-news{display:flex;gap:8px;align-items:center;justify-content:center;background:var(--green-lt);color:var(--green);border-radius:8px;padding:9px 12px;font-size:13.5px;margin-bottom:16px;text-align:center}
+.good-news svg{flex:none;width:18px;height:18px}
+
+.loader{text-align:center;padding-top:4px}
+.spinner{width:46px;height:46px;border-radius:50%;border:4px solid var(--green-lt);border-top-color:var(--green);margin:0 auto 16px;animation:spin .8s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+.load-list{list-style:none;display:inline-grid;gap:9px;text-align:left;margin-top:4px}
+.load-list li{display:flex;align-items:center;gap:10px;color:#a3adbd;font-weight:700;font-size:14px;transition:color .3s}
+.load-list li .dot{width:20px;height:20px;border-radius:50%;border:2px solid #cfd6e0;display:grid;place-items:center;transition:.3s}
+.load-list li.done{color:var(--ink)}
+.load-list li.done .dot{background:var(--green);border-color:var(--green)}
+.load-list li .dot svg{width:11px;height:11px;color:#fff;opacity:0}
+.load-list li.done .dot svg{opacity:1}
+
+.suggest{display:none;font-size:13px;margin:-4px 0 12px;color:var(--navy)}
+.suggest button{background:none;border:0;color:var(--green);font:800 13px var(--ff);text-decoration:underline;cursor:pointer}
+.consent{font-size:10.5px;line-height:1.45;color:#77808f;margin-top:12px}
+.consent a{color:var(--navy)}
+
+.exit{text-align:center}
+.exit .big{font-size:2.2rem;margin-bottom:4px}
+.exit p{color:var(--muted);font-size:14px;margin-bottom:14px}
+
+/* ---------- brand marquee ---------- */
+.brands{background:var(--green);padding:28px 0 32px}
+.brands-title{text-align:center;color:#fff;font-size:13px;font-weight:700;text-transform:uppercase;letter-spacing:.08em;margin-bottom:22px}
+.brand-marquee{max-width:1140px;margin:0 auto;overflow:hidden;-webkit-mask-image:linear-gradient(90deg,transparent,#000 12%,#000 88%,transparent);mask-image:linear-gradient(90deg,transparent,#000 12%,#000 88%,transparent)}
+.brand-track{display:flex;align-items:center;width:max-content;animation:brandScroll 32s linear infinite;will-change:transform;backface-visibility:hidden}
+.brand-track img{height:40px;width:150px;margin-right:56px;object-fit:contain;flex-shrink:0}
+@keyframes brandScroll{from{transform:translate3d(0,0,0)}to{transform:translate3d(-50%,0,0)}}
+@media (prefers-reduced-motion:reduce){.brand-track{animation-duration:90s}}
+
+/* ---------- section basics ---------- */
+section.block{padding:84px 0}
+.sec-head{text-align:center;max-width:680px;margin:0 auto 46px}
+.sec-head h2{font-size:clamp(1.7rem,3vw,2.4rem);font-weight:800;color:var(--navy);margin-top:8px}
+.sec-head p{color:var(--muted);font-size:1.05rem;margin-top:12px}
+
+/* standards (checklist + photo) */
+.standards{display:grid;grid-template-columns:1.2fr 1fr;gap:56px;align-items:center}
+.standards h2{font-size:clamp(1.7rem,3vw,2.3rem);font-weight:800;color:#000;line-height:1.15;margin-bottom:24px}
+.standards-list{list-style:none;display:grid;gap:20px}
+.standards-list li{position:relative;padding-left:44px;font-size:22px;font-weight:700;color:#000;line-height:1.35}
+.standards-list li::before{content:"";position:absolute;left:0;top:2px;width:26px;height:26px;border-radius:50%;background:var(--green) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='white' stroke-width='4' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpolyline points='20 6 9 17 4 12'/%3E%3C/svg%3E") center/14px no-repeat}
+.standards-media{border-radius:18px;overflow:hidden;box-shadow:0 18px 40px -20px rgba(16,30,55,.4);aspect-ratio:4/3}
+.standards-media img{width:100%;height:100%;object-fit:cover}
+
+/* seo */
+.seo{padding:56px 0 64px}
+.seo-toggle{display:flex;align-items:center;justify-content:center;gap:12px;margin:0 auto;background:var(--green);color:#fff;border:0;border-radius:10px;padding:20px 44px;min-width:280px;font:800 18px var(--ff);text-transform:uppercase;letter-spacing:.06em;cursor:pointer;box-shadow:0 8px 20px -8px rgba(32,141,89,.7);transition:transform .12s,box-shadow .18s}
+.seo-toggle:hover{transform:translateY(-1px);box-shadow:0 12px 26px -8px rgba(32,141,89,.8)}
+.seo-toggle .pm{font-size:28px;font-weight:700;line-height:1;margin-top:-2px}
+.seo-body{max-width:860px;margin:36px auto 0;display:none}
+.seo-body.open{display:block}
+.seo-body h3{font-size:1.2rem;color:var(--navy);margin:26px 0 8px}
+.seo-body h3:first-child{margin-top:0}
+.seo-body p{color:var(--muted);font-size:.96rem;margin-bottom:10px}
+
+/* footer */
+footer{background:var(--navy-dk);color:#aebbd0;padding:48px 0 56px;font-size:.84rem;text-align:center}
+footer .flogo{height:38px;width:auto;margin:0 auto 22px;filter:brightness(0) invert(1)}
+.flinks{display:flex;flex-wrap:wrap;justify-content:center;gap:6px 18px;margin-bottom:22px}
+.flinks a{color:#dbe3ef;text-decoration:none}
+.flinks a:hover{text-decoration:underline}
+footer .disc{max-width:820px;margin:0 auto 10px;font-size:.76rem;line-height:1.6;color:#8b9ab2}
+
+/* sticky mobile cta */
+.sticky{position:fixed;left:0;right:0;bottom:0;z-index:50;background:#fff;border-top:1px solid var(--line);padding:10px 16px calc(10px + env(safe-area-inset-bottom));box-shadow:0 -8px 24px -12px rgba(0,0,0,.25);transform:translateY(110%);transition:transform .3s;display:none}
+.sticky.show{transform:none}
+
+/* ---------- responsive ---------- */
+@media (max-width:980px){
+  .hero .wrap{grid-template-columns:1fr;gap:28px;padding-top:36px;padding-bottom:44px}
+  .hero::before{background:rgba(0,0,0,.72)}
+  .hero-copy{text-align:center}
+      .standards{grid-template-columns:1fr;gap:32px}
+  .standards-media{max-width:560px;margin:0 auto;width:100%}
+  .form-card{justify-self:center}
+  .sticky{display:block}
+  footer{padding-bottom:110px}
+  .header-badges .hide-sm{display:none}
+}
+@media (max-width:600px){
+  .wrap{padding:0 16px}
+  .site-header .wrap{height:62px}
+  .logo img{height:44px}
+  .header-badges{font-size:.78rem}
+  .hero h1{font-size:1.9rem;margin-bottom:10px}
+  .hero .sub{font-size:1rem;margin:0 auto}
+  .fc-body{padding:24px 18px 4px;min-height:0}
+  .standards-list li{font-size:19px}
+  section.block{padding:60px 0}
+  .row2{grid-template-columns:1fr;gap:0}
+}
+</style>
+</head>
+<body>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-check" viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol id="i-x" viewBox="0 0 24 24"><path d="M7 7l10 10M17 7L7 17" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"/></symbol>
+  <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14m-6-6 6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol id="i-pin" viewBox="0 0 24 24"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="9.5" r="2.5" fill="none" stroke="currentColor" stroke-width="2"/></symbol>
+  <symbol id="i-lock" viewBox="0 0 24 24"><rect x="5" y="11" width="14" height="10" rx="2" fill="none" stroke="currentColor" stroke-width="2.2"/><path d="M8 11V8a4 4 0 0 1 8 0v3" fill="none" stroke="currentColor" stroke-width="2.2"/></symbol>
+  <symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 2.5 4 5.5v6c0 5 3.4 8.9 8 10 4.6-1.1 8-5 8-10v-6z" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"/><path d="m8.5 12 2.5 2.5 4.5-5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol id="i-phone" viewBox="0 0 24 24"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></symbol>
+  <symbol id="i-mail" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2" fill="none" stroke="currentColor" stroke-width="2"/><path d="m3.5 6.5 8.5 6.5 8.5-6.5" fill="none" stroke="currentColor" stroke-width="2"/></symbol>
+  <symbol id="i-user" viewBox="0 0 24 24"><circle cx="12" cy="8" r="4" fill="none" stroke="currentColor" stroke-width="2"/><path d="M4 21a8 8 0 0 1 16 0" fill="none" stroke="currentColor" stroke-width="2"/></symbol>
+</svg>
+
+<header class="site-header">
+  <div class="wrap">
+    <a class="logo" href="#top" aria-label="Top Gutter Brands home"><img src="img/logo.svg" alt="Top Gutter Brands" width="168" height="42"></a>
+    <div class="header-badges">
+      <span><svg><use href="#i-shield"/></svg>100% Free Quotes</span>
+      <span class="hide-sm"><svg><use href="#i-lock"/></svg>Secure &amp; Private</span>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+<!-- ================= HERO ================= -->
+<section class="hero">
+  <div class="wrap">
+    <div class="hero-copy">
+      <h1>Compare Local Gutter Guard Prices</h1>
+      <p class="sub">See how much you could save. It takes less than a minute and could save you thousands on gutter protection!</p>
+    </div>
+
+    <!-- ===== Multi-step lead form ===== -->
+    <div class="form-card" id="quote">
+      <div class="fc-body">
+        <div class="qp-steps" aria-hidden="false"><button type="button" class="qp-dot is-active" data-goto="1" aria-label="Step 1" disabled>1</button><div class="qp-line"></div><button type="button" class="qp-dot" data-goto="2" aria-label="Step 2" disabled>2</button><div class="qp-line"></div><button type="button" class="qp-dot" data-goto="3" aria-label="Step 3" disabled>3</button><div class="qp-line"></div><button type="button" class="qp-dot" data-goto="4" aria-label="Step 4" disabled>4</button></div>
+        <form id="leadForm" novalidate autocomplete="on">
+          <!-- 1: ZIP -->
+          <div class="step active" data-step="zip">
+            <h2 class="fs-title">Check prices in your area</h2>
+            <div class="field"><input class="input" id="zip" name="zip" inputmode="numeric" autocomplete="postal-code" maxlength="5" placeholder="Zip Code" aria-label="ZIP code"></div>
+            <p class="err" id="zipErr">Please enter a valid 5-digit ZIP code.</p>
+            <button type="button" class="btn-step" id="zipBtn">Compare Prices</button>
+          </div>
+
+          <!-- loader -->
+          <div class="step" data-step="loading">
+            <div class="loader">
+              <div class="spinner"></div>
+              <h2 class="fs-title">Checking your area…</h2>
+              <ul class="load-list">
+                <li><span class="dot"><svg><use href="#i-check"/></svg></span>Verifying service area for&nbsp;<span class="zipEcho"></span></li>
+                <li><span class="dot"><svg><use href="#i-check"/></svg></span>Finding top gutter brands nearby</li>
+                <li><span class="dot"><svg><use href="#i-check"/></svg></span>Preparing your free comparison</li>
+              </ul>
+            </div>
+          </div>
+
+          <!-- 2: own home -->
+          <div class="step" data-step="own">
+            <div class="good-news"><svg><use href="#i-shield"/></svg><span>Comparing top brands in <b class="cityEcho">your area</b>.</span></div>
+            <h2 class="fs-title">Do you own your home?</h2>
+            <div class="options" data-field="homeowner">
+              <button type="button" class="opt" data-value="yes"><span class="radio"></span>Yes</button>
+              <button type="button" class="opt" data-value="authorized"><span class="radio"></span>No, but I'm authorized to make changes</button>
+              <button type="button" class="opt" data-value="no"><span class="radio"></span>No</button>
+            </div>
+          </div>
+
+          <!-- 3: name -->
+          <div class="step" data-step="name">
+            <h2 class="fs-title">Who are we speaking with?</h2>
+            <div class="row2">
+              <div class="field"><input class="input" id="fname" name="fname" autocomplete="given-name" placeholder="First Name" aria-label="First name"></div>
+              <div class="field"><input class="input" id="lname" name="lname" autocomplete="family-name" placeholder="Last Name" aria-label="Last name"></div>
+            </div>
+            <p class="err" id="nameErr">Please enter your first and last name.</p>
+            <button type="button" class="btn-step" id="nameBtn">Continue →</button>
+          </div>
+
+          <!-- 4: contact -->
+          <div class="step" data-step="contact">
+            <h2 class="fs-title">How can we reach you<span class="fnameEcho"></span>?</h2>
+            <div class="field"><input class="input" id="phone" name="phone" type="tel" inputmode="tel" autocomplete="tel-national" placeholder="Phone Number" aria-label="Phone number"></div>
+            <p class="err" id="phoneErr">Please enter a valid 10-digit phone number.</p>
+            <div class="field"><input class="input" id="email" name="email" type="email" autocomplete="email" placeholder="Email Address" aria-label="Email address"></div>
+            <p class="suggest" id="emailSuggest">Did you mean <button type="button"></button>?</p>
+            <p class="err" id="emailErr">Please enter a valid email address.</p>
+            <button type="submit" class="btn-step" id="submitBtn">Get My Free Quotes →</button>
+            <p class="consent" id="consentText">By clicking "Get My Free Quotes," I agree to the <a href="#" target="_blank">Terms of Use</a> and <a href="#" target="_blank">Privacy Policy</a> and give my express written consent for Top Gutter Brands and up to four of its <a href="#" target="_blank">gutter protection partners</a> to contact me about gutter protection at the phone number and email provided, including by calls and texts that may use an autodialer, artificial or prerecorded voice, even if my number is on a Do Not Call list. Consent is not a condition of purchase. Msg &amp; data rates may apply. Reply STOP to opt out.</p>
+            <input type="hidden" name="xxTrustedFormCertUrl" id="xxTrustedFormCertUrl">
+          </div>
+
+          <!-- exit: not homeowner -->
+          <div class="step" data-step="exit">
+            <div class="exit">
+              <div class="big">🏡</div>
+              <h2 class="fs-title">Thanks for checking!</h2>
+              <p>Gutter guard installers need the homeowner's approval before they can quote. Share this page with your homeowner or landlord so they can compare top brands for free.</p>
+              <button type="button" class="btn-step" id="shareBtn">Copy Link to Share</button>
+              <button type="button" class="back" data-back>← I'm the homeowner, go back</button>
+            </div>
+          </div>
+        </form>
+      </div>
+      <p class="trust-line">Free to compare • No obligation • Takes less than 1 minute</p>
+    </div>
+  </div>
+</section>
+
+<!-- ================= BRANDS ================= -->
+<section class="brands">
+  <div class="wrap">
+    <h2 class="brands-title">Compare Top Gutter Brands</h2>
+    <div class="brand-marquee" role="img" aria-label="Top gutter brands: LeafGuard, LeafFilter, Gutter Helmet, All American Gutter Protection, Gutter Savings, Thompson Creek">
+      <div class="brand-track">
+        <img src="img/w-leafguard.png" alt="" aria-hidden="true">
+        <img src="img/w-leaffilter.png" alt="" aria-hidden="true">
+        <img src="img/w-gutterhelmet.png" alt="" aria-hidden="true">
+        <img src="img/w-allamerican.png" alt="" aria-hidden="true">
+        <img src="img/w-guttersavings.png" alt="" aria-hidden="true">
+        <img src="img/w-thompson.png" alt="" aria-hidden="true">
+        <img src="img/w-leafguard.png" alt="" aria-hidden="true">
+        <img src="img/w-leaffilter.png" alt="" aria-hidden="true">
+        <img src="img/w-gutterhelmet.png" alt="" aria-hidden="true">
+        <img src="img/w-allamerican.png" alt="" aria-hidden="true">
+        <img src="img/w-guttersavings.png" alt="" aria-hidden="true">
+        <img src="img/w-thompson.png" alt="" aria-hidden="true">
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= STANDARDS ================= -->
+<section class="block">
+  <div class="wrap standards">
+    <div>
+      <h2>Done Right From Start to Finish</h2>
+      <ul class="standards-list">
+        <li>Clog-Free Gutter Protection</li>
+        <li>Blocks Leaves, Pine Needles, Debris &amp; More</li>
+        <li>Protect Your Home from Rot &amp; Mold</li>
+        <li>Lifetime Warranty</li>
+        <li>Fast, Clean Installation</li>
+      </ul>
+    </div>
+    <div class="standards-media"><img src="img/gallery.png" alt="Professional installing gutter protection on a home" loading="lazy"></div>
+  </div>
+</section>
+
+<!-- ================= SEO CONTENT ================= -->
+<section class="seo">
+  <div class="wrap">
+    <button class="seo-toggle" id="seoToggle" aria-expanded="false" aria-controls="seoBody"><span class="pm">+</span><span class="lbl">Read More</span></button>
+    <div class="seo-body" id="seoBody">
+      <h3>Why Your Gutters Matter</h3>
+      <p>Your gutters carry thousands of gallons of rainwater away from your home every year. When they work, you barely notice them. When they clog, water spills over the sides and soaks your roof edges, siding, landscaping and foundation, which leads to some of the most expensive repairs a homeowner can face.</p>
+      <h3>What Are Gutter Guards?</h3>
+      <p>Gutter guards (also called gutter covers, gutter protection or leaf guards) are systems installed over or inside your gutters to keep debris out while letting water flow freely. Popular designs include micro-mesh screens, solid reverse-curve hoods and perforated covers. Each one handles leaves, pine needles and shingle grit a little differently.</p>
+      <h3>Choosing the Right Gutter Guard Brand</h3>
+      <p>Leading brands differ in materials, installation methods, warranties and price. Some replace your gutters entirely with a one-piece covered system, while others install a guard over your existing gutters. The best choice depends on the trees around your home, your roof pitch, local rainfall and your budget, which is why comparing several quotes side by side pays off.</p>
+      <h3>Is Professional Installation Worth It?</h3>
+      <p>DIY gutter covers from a hardware store can help, but they often shift, sag or let small debris through. Professionally installed systems are fitted to your roofline, secured to handle heavy rain and wind, and usually come with a manufacturer-backed warranty, so you can stop worrying about your gutters for good.</p>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <img class="flogo" src="img/logo.svg" alt="Top Gutter Brands" loading="lazy">
+    <nav class="flinks" aria-label="Footer">
+      <a href="#">About</a><a href="#">Privacy Policy</a><a href="#">Terms of Use</a><a href="#">Our Partners</a><a href="#">Do Not Sell or Share My Personal Information</a><a href="#">Contact Us</a>
+    </nav>
+    <p class="disc">*Clog-free guarantees are offered by participating manufacturers and installers. Terms, conditions and coverage vary by brand. Ask your installer for complete warranty details.</p>
+    <p class="disc">Top Gutter Brands is a free service that connects homeowners with independent gutter protection providers. We do not install gutter products ourselves. Brands shown are representative of our network, and actual matches depend on local availability and other factors. All trademarks and logos are the property of their respective owners.</p>
+    <p class="disc">© 2026 Top Gutter Brands. All rights reserved.</p>
+  </div>
+</footer>
+
+<div class="sticky" id="sticky"><a href="#quote" class="btn btn-block js-to-form">Compare Gutter Guard Prices <svg><use href="#i-arrow"/></svg></a></div>
+
+<script>
+(function(){
+  /* ---------- config ---------- */
+  var LEAD_ENDPOINT = '';           // set to your lead-post URL (receives JSON). Empty = redirect only.
+  var THANK_YOU_URL = 'thank-you.html';
+  var MIN_LOADER_MS = 1800;
+
+  var form = document.getElementById('leadForm');
+  var dots = document.querySelectorAll('.qp-dot'), lines = document.querySelectorAll('.qp-line');
+  var steps = {};
+  form.querySelectorAll('.step').forEach(function(s){ steps[s.dataset.step] = s; });
+  var STEPNUM = {zip:1, loading:1, own:2, exit:2, name:3, contact:4};
+  var NUMSTEP = {1:'zip', 2:'own', 3:'name', 4:'contact'};
+  var history = [];
+  var current = 'zip';
+
+  /* lead data + attribution */
+  var qs = new URLSearchParams(location.search);
+  var lead = {
+    zip:'', city:'', state:'', homeowner:'', fname:'', lname:'', phone:'', email:'',
+    landing_url: location.href.split('#')[0],
+    utm_source: qs.get('utm_source')||'', utm_medium: qs.get('utm_medium')||'', utm_campaign: qs.get('utm_campaign')||'',
+    utm_term: qs.get('utm_term')||'', utm_content: qs.get('utm_content')||'', gclid: qs.get('gclid')||'', msclkid: qs.get('msclkid')||''
+  };
+
+  function show(name, push){
+    if (push !== false && current !== name && current !== 'loading') history.push(current);
+    steps[current].classList.remove('active');
+    steps[name].classList.add('active');
+    current = name;
+    var n = STEPNUM[name];
+    dots.forEach(function(d, i){
+      var k = i + 1;
+      d.classList.toggle('is-active', k === n);
+      d.classList.toggle('is-done', k < n && name !== 'loading');
+      d.disabled = !(k < n && name !== 'loading');
+    });
+    lines.forEach(function(l, i){ l.classList.toggle('is-active', i + 1 < n); });
+    var first = steps[name].querySelector('input:not([type=hidden])');
+    if (first && window.matchMedia('(hover:hover)').matches) setTimeout(function(){ first.focus(); }, 60);
+  }
+  dots.forEach(function(d){
+    d.addEventListener('click', function(){
+      var target = NUMSTEP[d.dataset.goto];
+      while (history.length && history[history.length - 1] !== target) history.pop();
+      history.pop();
+      show(target, false);
+    });
+  });
+  form.querySelectorAll('[data-back]').forEach(function(b){
+    b.addEventListener('click', function(){ var prev = history.pop() || 'zip'; show(prev, false); });
+  });
+
+  function setErr(id, on, input){
+    document.getElementById(id).classList.toggle('show', on);
+    if (input) input.classList.toggle('invalid', on);
+  }
+
+  /* ---------- step 1: ZIP + lookup ---------- */
+  var zip = document.getElementById('zip');
+  zip.addEventListener('input', function(){ zip.value = zip.value.replace(/\D/g,'').slice(0,5); setErr('zipErr', false, zip); });
+
+  function lookupZip(z){
+    var ctrl = window.AbortController ? new AbortController() : null;
+    var t = setTimeout(function(){ ctrl && ctrl.abort(); }, 3000);
+    return fetch('https://api.zippopotam.us/us/' + z, ctrl ? {signal: ctrl.signal} : {})
+      .then(function(r){ return r.ok ? r.json() : null; })
+      .then(function(d){ clearTimeout(t); if (!d || !d.places || !d.places[0]) return null; return {city: d.places[0]['place name'], state: d.places[0]['state abbreviation']}; })
+      .catch(function(){ clearTimeout(t); return null; });
+  }
+
+  function submitZip(){
+    var z = zip.value.trim();
+    if (!/^\d{5}$/.test(z) || z === '00000') { setErr('zipErr', true, zip); zip.focus(); return; }
+    lead.zip = z;
+    document.querySelectorAll('.zipEcho').forEach(function(e){ e.textContent = z; });
+    show('loading');
+    var items = steps.loading.querySelectorAll('.load-list li');
+    items.forEach(function(li){ li.classList.remove('done'); });
+    items.forEach(function(li, i){ setTimeout(function(){ li.classList.add('done'); }, 450 + i * 480); });
+    var started = Date.now();
+    lookupZip(z).then(function(place){
+      if (place){ lead.city = place.city; lead.state = place.state; }
+      var label = place ? place.city + ', ' + place.state : 'your area';
+      document.querySelectorAll('.cityEcho').forEach(function(e){ e.textContent = label; });
+      setTimeout(function(){ show('own'); }, Math.max(0, MIN_LOADER_MS - (Date.now() - started)));
+    });
+  }
+  document.getElementById('zipBtn').addEventListener('click', submitZip);
+
+  /* ---------- option steps (auto-advance) ---------- */
+  var NEXT = {homeowner: function(v){ return v === 'no' ? 'exit' : 'name'; }};
+  form.querySelectorAll('.options').forEach(function(group){
+    var field = group.dataset.field;
+    group.querySelectorAll('.opt').forEach(function(btn){
+      btn.addEventListener('click', function(){
+        group.querySelectorAll('.opt').forEach(function(b){ b.classList.remove('selected'); });
+        btn.classList.add('selected');
+        lead[field] = btn.dataset.value;
+        setTimeout(function(){ show(NEXT[field](btn.dataset.value)); }, 220);
+      });
+    });
+  });
+
+  /* ---------- step 3: name ---------- */
+  var fname = document.getElementById('fname'), lname = document.getElementById('lname');
+  function cap(s){ return s.replace(/\s+/g,' ').trim().replace(/(^|[\s'-])([a-z])/g, function(m,a,b){ return a + b.toUpperCase(); }); }
+  document.getElementById('nameBtn').addEventListener('click', function(){
+    var f = cap(fname.value), l = cap(lname.value);
+    var ok = /^[A-Za-zÀ-ÿ' .-]{1,40}$/;
+    var fBad = !ok.test(f), lBad = !ok.test(l);
+    fname.classList.toggle('invalid', fBad); lname.classList.toggle('invalid', lBad);
+    setErr('nameErr', fBad || lBad);
+    if (fBad || lBad) { (fBad ? fname : lname).focus(); return; }
+    lead.fname = f; lead.lname = l;
+    document.querySelector('.fnameEcho').textContent = ', ' + f;
+    show('contact');
+  });
+
+  /* ---------- step 4: contact ---------- */
+  var phone = document.getElementById('phone'), email = document.getElementById('email');
+  phone.addEventListener('input', function(){
+    var d = phone.value.replace(/\D/g,'');
+    if (d.length === 11 && d[0] === '1') d = d.slice(1);
+    d = d.slice(0,10);
+    var out = d;
+    if (d.length > 6) out = '(' + d.slice(0,3) + ') ' + d.slice(3,6) + '-' + d.slice(6);
+    else if (d.length > 3) out = '(' + d.slice(0,3) + ') ' + d.slice(3);
+    else if (d.length) out = '(' + d;
+    phone.value = out;
+    setErr('phoneErr', false, phone);
+  });
+  function validPhone(v){
+    var d = v.replace(/\D/g,'');
+    if (d.length !== 10) return false;
+    if (!/^[2-9]\d{2}[2-9]\d{6}$/.test(d)) return false;
+    if (/^(\d)\1{9}$/.test(d)) return false;
+    if (d.slice(3,6) === '555' && /^01/.test(d.slice(6))) return false;
+    if (d === '1234567890' || d.slice(0,3) === '555') return false;
+    return true;
+  }
+  var TYPOS = {'gmial.com':'gmail.com','gmai.com':'gmail.com','gamil.com':'gmail.com','gmail.co':'gmail.com','gmail.con':'gmail.com','gmal.com':'gmail.com','gnail.com':'gmail.com','gmaill.com':'gmail.com',
+    'yaho.com':'yahoo.com','yahooo.com':'yahoo.com','yahoo.co':'yahoo.com','yahoo.con':'yahoo.com','hotmal.com':'hotmail.com','hotmial.com':'hotmail.com','hotmail.co':'hotmail.com','hotmail.con':'hotmail.com',
+    'outlok.com':'outlook.com','outlook.co':'outlook.com','outlook.con':'outlook.com','aol.co':'aol.com','aol.con':'aol.com','iclod.com':'icloud.com','icloud.co':'icloud.com','icoud.com':'icloud.com','comcast.com':'comcast.net','att.com':'att.net'};
+  var sug = document.getElementById('emailSuggest'), sugBtn = sug.querySelector('button');
+  function checkTypo(){
+    var v = email.value.trim().toLowerCase(), at = v.lastIndexOf('@');
+    var fix = at > 0 && TYPOS[v.slice(at+1)];
+    if (fix){ sugBtn.textContent = v.slice(0, at+1) + fix; sug.style.display = 'block'; } else sug.style.display = 'none';
+    return !!fix;
+  }
+  email.addEventListener('blur', checkTypo);
+  email.addEventListener('input', function(){ setErr('emailErr', false, email); sug.style.display = 'none'; });
+  sugBtn.addEventListener('click', function(){ email.value = sugBtn.textContent; sug.style.display = 'none'; });
+
+  var submitting = false;
+  form.addEventListener('submit', function(e){
+    e.preventDefault();
+    if (current !== 'contact') { var b = steps[current].querySelector('.btn-step'); if (b) b.click(); return; }
+    if (submitting) return;
+    var pOk = validPhone(phone.value), eOk = /^[^\s@]+@[^\s@]+\.[a-z]{2,}$/i.test(email.value.trim());
+    setErr('phoneErr', !pOk, phone); setErr('emailErr', !eOk, email);
+    if (!pOk) { phone.focus(); return; }
+    if (!eOk) { email.focus(); return; }
+    if (checkTypo() && !email.dataset.warned) { email.dataset.warned = '1'; return; } // nudge once
+    submitting = true;
+    var btn = document.getElementById('submitBtn');
+    btn.disabled = true; btn.textContent = 'Submitting…';
+    lead.phone = phone.value.replace(/\D/g,'');
+    lead.email = email.value.trim();
+    lead.trustedform_cert_url = (document.getElementById('xxTrustedFormCertUrl')||{}).value || '';
+    lead.tcpa_consent_text = document.getElementById('consentText').textContent.replace(/\s+/g,' ').trim();
+    lead.submitted_at = new Date().toISOString();
+    if (window.dataLayer) window.dataLayer.push({event:'lead_submit', lead_zip: lead.zip, homeowner: lead.homeowner});
+    var dest = THANK_YOU_URL + '?' + new URLSearchParams({fname: lead.fname, city: lead.city}).toString();
+    var go = function(){ location.href = dest; };
+    if (!LEAD_ENDPOINT) return go();
+    fetch(LEAD_ENDPOINT, {method:'POST', headers:{'Content-Type':'application/json'}, body: JSON.stringify(lead), keepalive:true})
+      .then(go, go);
+    setTimeout(go, 4000);
+  });
+
+  /* Enter key = continue on the active step */
+  form.addEventListener('keydown', function(e){
+    if (e.key !== 'Enter' || e.target.tagName !== 'INPUT') return;
+    e.preventDefault();
+    if (current === 'contact') { form.requestSubmit ? form.requestSubmit() : form.dispatchEvent(new Event('submit', {cancelable:true})); return; }
+    var b = steps[current].querySelector('.btn-step'); if (b) b.click();
+  });
+
+  /* exit step: copy link */
+  document.getElementById('shareBtn').addEventListener('click', function(){
+    var btn = this, url = location.href.split('#')[0];
+    var done = function(){ btn.textContent = 'Link copied ✓'; };
+    if (navigator.share) navigator.share({title:'Compare gutter guard prices', url:url}).catch(function(){});
+    else if (navigator.clipboard) navigator.clipboard.writeText(url).then(done, done);
+  });
+
+  /* ---------- jump-to-form links ---------- */
+  var card = document.getElementById('quote');
+  function toForm(e){
+    if (e) e.preventDefault();
+    card.scrollIntoView({behavior:'smooth', block:'start'});
+    var inp = steps[current].querySelector('input:not([type=hidden])');
+    if (inp) setTimeout(function(){ inp.focus({preventScroll:true}); }, 600);
+  }
+  document.querySelectorAll('.js-to-form').forEach(function(a){ a.addEventListener('click', toForm); });
+
+  /* sticky mobile CTA: show when the form card is off-screen */
+  var sticky = document.getElementById('sticky');
+  if ('IntersectionObserver' in window){
+    new IntersectionObserver(function(en){ sticky.classList.toggle('show', !en[0].isIntersecting); }).observe(card);
+  }
+
+  /* SEO toggle */
+  var seoT = document.getElementById('seoToggle'), seoB = document.getElementById('seoBody');
+  seoT.addEventListener('click', function(){
+    var open = seoB.classList.toggle('open');
+    seoT.setAttribute('aria-expanded', open);
+    seoT.querySelector('.pm').textContent = open ? '−' : '+';
+    seoT.querySelector('.lbl').textContent = open ? 'Read Less' : 'Read More';
+  });
+})();
+</script>
+
+<!-- TrustedForm: uncomment once your TrustedForm account is active. It fills #xxTrustedFormCertUrl automatically.
+<script type="text/javascript">
+(function() {
+  var tf = document.createElement('script'); tf.type = 'text/javascript'; tf.async = true;
+  tf.src = ("https:" == document.location.protocol ? 'https' : 'http') + "://api.trustedform.com/trustedform.js?field=xxTrustedFormCertUrl&use_tagged_consent=true&l=" + new Date().getTime() + Math.random();
+  var s = document.getElementsByTagName('script')[0]; s.parentNode.insertBefore(tf, s);
+})();
+</script>
+-->
+</body>
+</html>

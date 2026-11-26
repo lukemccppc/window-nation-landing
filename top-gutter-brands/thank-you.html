@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>You're All Set | Top Gutter Brands</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath d='M16 2 4 6v9c0 7.5 5.1 13.2 12 15 6.9-1.8 12-7.5 12-15V6z' fill='%23208d59'/%3E%3Cpath d='m10 16 4 4 8-8' stroke='%23fff' stroke-width='3' fill='none' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Mulish:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--green:#208d59;--green-lt:rgba(32,141,89,.1);--navy:#243F6A;--navy-dk:#192d4d;--ink:#18212f;--muted:#5a6577;--line:#dfe5ee;--soft:#f5f7fa}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:"Mulish",system-ui,sans-serif;color:var(--ink);background:var(--soft);line-height:1.55;-webkit-font-smoothing:antialiased;min-height:100vh;display:flex;flex-direction:column}
+header{background:#fff;border-bottom:1px solid var(--line)}
+header .wrap{height:72px;display:flex;align-items:center}
+header img{height:56px}
+.wrap{max-width:760px;margin:0 auto;padding:0 16px;width:100%}
+main{flex:1;padding:56px 0 72px}
+.card{background:#fff;border-radius:16px;border:1px solid var(--line);box-shadow:0 18px 50px -24px rgba(16,30,55,.35);padding:44px 36px;text-align:center}
+.badge{width:76px;height:76px;border-radius:50%;background:var(--green);display:grid;place-items:center;margin:0 auto 20px;box-shadow:0 0 0 10px var(--green-lt);animation:pop .5s cubic-bezier(.2,1.4,.4,1)}
+.badge svg{width:38px;height:38px;color:#fff}
+@keyframes pop{from{transform:scale(.4);opacity:0}to{transform:none;opacity:1}}
+h1{font-size:clamp(1.7rem,4vw,2.3rem);font-weight:800;color:var(--navy);letter-spacing:-.02em;line-height:1.15;margin-bottom:10px}
+.lead{color:var(--muted);font-size:1.08rem;max-width:520px;margin:0 auto}
+.next{margin-top:36px;text-align:left;display:grid;gap:16px}
+.next h2{font-size:.8rem;letter-spacing:.12em;text-transform:uppercase;color:var(--green);font-weight:800;text-align:center;margin-bottom:4px}
+.item{display:flex;gap:16px;align-items:flex-start;padding:18px;border:1px solid var(--line);border-radius:12px}
+.item .n{flex:none;width:38px;height:38px;border-radius:10px;background:var(--navy);color:#fff;font-weight:800;display:grid;place-items:center}
+.item h3{font-size:1.02rem;margin-bottom:2px}
+.item p{color:var(--muted);font-size:.94rem}
+.tip{margin-top:24px;background:var(--green-lt);border:1px solid rgba(32,141,89,.3);border-radius:12px;padding:16px 18px;color:var(--green);font-size:.93rem;text-align:left}
+footer{background:var(--navy-dk);color:#8b9ab2;text-align:center;font-size:.78rem;padding:28px 16px}
+@media (max-width:600px){.card{padding:34px 20px}header .wrap{height:62px}header img{height:44px}}
+</style>
+</head>
+<body>
+<header><div class="wrap"><img src="img/logo.svg" alt="Top Gutter Brands"></div></header>
+<main>
+  <div class="wrap">
+    <div class="card">
+      <div class="badge"><svg viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+      <h1 id="title">You're all set!</h1>
+      <p class="lead" id="lead">We're matching you with top gutter protection companies in your area. Keep your phone handy.</p>
+
+      <div class="next">
+        <h2>What happens next</h2>
+        <div class="item"><div class="n">1</div><div><h3>Expect a quick call</h3><p>Top gutter guard companies that serve your area will reach out shortly to confirm a few details.</p></div></div>
+        <div class="item"><div class="n">2</div><div><h3>Schedule your free estimate</h3><p>Pick a time that works for you. A specialist will measure your gutters and recommend the right system.</p></div></div>
+        <div class="item"><div class="n">3</div><div><h3>Compare &amp; say goodbye to gutter cleaning</h3><p>Review your quotes side by side. There's never any obligation to buy.</p></div></div>
+      </div>
+      <p class="tip"><b>Tip:</b> Calls may come from local numbers you don't recognize. Answering helps you get your free quotes faster.</p>
+    </div>
+  </div>
+</main>
+<footer>© 2026 Top Gutter Brands. All rights reserved.</footer>
+<script>
+(function(){
+  var q = new URLSearchParams(location.search);
+  var clean = function(s){ return (s||'').replace(/[^A-Za-zÀ-ÿ' .-]/g,'').slice(0,40).trim(); };
+  var f = clean(q.get('fname')), c = clean(q.get('city'));
+  if (f) document.getElementById('title').textContent = "You're all set, " + f + '!';
+  if (c) document.getElementById('lead').textContent = "We're matching you with top gutter protection companies in " + c + '. Keep your phone handy.';
+  if (window.dataLayer) window.dataLayer.push({event:'lead_thank_you'});
+})();
+</script>
+</body>
+</html>
