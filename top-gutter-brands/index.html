@@ -8,14 +8,14 @@
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath d='M16 2 4 6v9c0 7.5 5.1 13.2 12 15 6.9-1.8 12-7.5 12-15V6z' fill='%23208d59'/%3E%3Cpath d='m10 16 4 4 8-8' stroke='%23fff' stroke-width='3' fill='none' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Mulish:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700;900&display=swap" rel="stylesheet">
 <link rel="preload" as="image" href="img/hero.jpg">
 <style>
 :root{
   --green:#208d59; --green-lt:rgba(32,141,89,.1);
   --navy:#243F6A; --navy-dk:#192d4d; --navy-lt:#eef2f8;
   --ink:#18212f; --muted:#5a6577; --line:#dfe5ee; --soft:#f5f7fa;
-  --radius:14px; --ff:"Mulish",system-ui,-apple-system,sans-serif; --shadow:0 18px 50px -18px rgba(16,30,55,.45);
+  --radius:14px; --ff:"Lato",system-ui,-apple-system,sans-serif; --shadow:0 18px 50px -18px rgba(16,30,55,.45);
 }
 *{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth}
@@ -133,10 +133,16 @@ section.block{padding:84px 0}
 .standards-media img{width:100%;height:100%;object-fit:cover}
 
 /* seo */
-.seo{padding:56px 0 64px}
-.seo-toggle{display:flex;align-items:center;justify-content:center;gap:12px;margin:0 auto;background:var(--green);color:#fff;border:0;border-radius:10px;padding:20px 44px;min-width:280px;font:800 18px var(--ff);text-transform:uppercase;letter-spacing:.06em;cursor:pointer;box-shadow:0 8px 20px -8px rgba(32,141,89,.7);transition:transform .12s,box-shadow .18s}
-.seo-toggle:hover{transform:translateY(-1px);box-shadow:0 12px 26px -8px rgba(32,141,89,.8)}
-.seo-toggle .pm{font-size:28px;font-weight:700;line-height:1;margin-top:-2px}
+.seo{border-top:1px solid #dcdfe3;padding:0 0 64px}
+.seo-toggle{display:flex;flex-direction:column;align-items:center;gap:14px;margin:-25px auto 0;background:none;border:0;padding:0;cursor:pointer;font:400 16px var(--ff);color:#6b7079}
+.seo-toggle .circle{position:relative;width:50px;height:50px;border-radius:50%;background:#fff;border:1px solid #dcdfe3;transition:border-color .15s}
+.seo-toggle .circle::before,.seo-toggle .circle::after{content:"";position:absolute;left:50%;top:50%;width:18px;height:2px;background:#6b7079;transform:translate(-50%,-50%);transition:transform .2s,background .15s}
+.seo-toggle .circle::after{transform:translate(-50%,-50%) rotate(90deg)}
+.seo-toggle[aria-expanded="true"] .circle::after{transform:translate(-50%,-50%) rotate(0deg)}
+.seo-toggle .lbl{text-decoration:underline;text-underline-offset:3px}
+.seo-toggle:hover .lbl{color:var(--ink)}
+.seo-toggle:hover .circle{border-color:#b9bec5}
+.seo-toggle:hover .circle::before,.seo-toggle:hover .circle::after{background:var(--ink)}
 .seo-body{max-width:860px;margin:36px auto 0;display:none}
 .seo-body.open{display:block}
 .seo-body h3{font-size:1.2rem;color:var(--navy);margin:26px 0 8px}
@@ -338,7 +344,7 @@ footer .disc{max-width:820px;margin:0 auto 10px;font-size:.76rem;line-height:1.6
 <!-- ================= SEO CONTENT ================= -->
 <section class="seo">
   <div class="wrap">
-    <button class="seo-toggle" id="seoToggle" aria-expanded="false" aria-controls="seoBody"><span class="pm">+</span><span class="lbl">Read More</span></button>
+    <button class="seo-toggle" id="seoToggle" aria-expanded="false" aria-controls="seoBody"><span class="circle" aria-hidden="true"></span><span class="lbl">Show More Info</span></button>
     <div class="seo-body" id="seoBody">
       <h3>Why Your Gutters Matter</h3>
       <p>Your gutters carry thousands of gallons of rainwater away from your home every year. When they work, you barely notice them. When they clog, water spills over the sides and soaks your roof edges, siding, landscaping and foundation, which leads to some of the most expensive repairs a homeowner can face.</p>
@@ -586,8 +592,7 @@ footer .disc{max-width:820px;margin:0 auto 10px;font-size:.76rem;line-height:1.6
   seoT.addEventListener('click', function(){
     var open = seoB.classList.toggle('open');
     seoT.setAttribute('aria-expanded', open);
-    seoT.querySelector('.pm').textContent = open ? '−' : '+';
-    seoT.querySelector('.lbl').textContent = open ? 'Read Less' : 'Read More';
+    seoT.querySelector('.lbl').textContent = open ? 'Show Less Info' : 'Show More Info';
   });
 })();
 </script>
