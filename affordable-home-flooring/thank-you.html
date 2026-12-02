@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Matching You With a Local Pro | Affordable Home</title>
+<meta name="robots" content="noindex, nofollow" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Mulish:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+  :root {
+    --bg: #F7F5F0;
+    --navy: #2F4679;
+    --orange: #FE6C34;
+    --orange-dim: #B24C24;
+    --ink: #1E2530;
+    --stone: #5B6472;
+    --line: #E2DED5;
+    --font: 'Mulish', -apple-system, BlinkMacSystemFont, sans-serif;
+  }
+
+  body { font-family: var(--font); color: var(--ink); background: var(--bg); line-height: 1.6; -webkit-font-smoothing: antialiased; min-height: 100vh; display: flex; flex-direction: column; }
+  img { max-width: 100%; display: block; }
+
+  .site-header { padding: 28px 24px 0; display: flex; justify-content: center; }
+  .site-header img { height: 30px; width: auto; }
+
+  main { flex: 1; display: flex; align-items: center; justify-content: center; padding: 48px 24px; }
+  .stage { width: 100%; max-width: 480px; text-align: center; }
+  [hidden] { display: none !important; }
+
+  h1 { font-size: clamp(26px, 5vw, 34px); font-weight: 800; line-height: 1.15; color: #000; margin-bottom: 12px; }
+  .sub { font-size: 16.5px; color: var(--stone); }
+
+  /* Matching state */
+  .spinner {
+    width: 56px; height: 56px; border-radius: 50%;
+    border: 5px solid #E4DFD3; border-top-color: var(--orange);
+    margin: 0 auto 28px;
+    animation: spin .9s linear infinite;
+  }
+  @keyframes spin { to { transform: rotate(360deg); } }
+
+  /* Matched state */
+  .check {
+    width: 64px; height: 64px; border-radius: 50%; background: var(--orange);
+    display: grid; place-items: center; margin: 0 auto 22px;
+    animation: pop .35s ease;
+  }
+  @keyframes pop { from { transform: scale(.6); opacity: 0; } to { transform: scale(1); opacity: 1; } }
+  .match-card {
+    background: #FFFFFF; border: 1px solid var(--line); border-radius: 16px;
+    padding: 28px 24px; margin: 28px 0 0;
+  }
+  .match-logo { max-height: 52px; max-width: 200px; width: auto; margin: 0 auto 18px; }
+  .match-name { font-size: 26px; font-weight: 800; color: #000; line-height: 1.2; }
+  .match-note { font-size: 15.5px; color: var(--stone); margin-top: 10px; }
+  .match-call {
+    display: inline-block; margin-top: 20px; padding: 14px 28px; border-radius: 8px;
+    background: var(--orange); color: #FFFFFF; font-weight: 800; font-size: 15px;
+    letter-spacing: .02em; text-transform: uppercase; text-decoration: none;
+  }
+  .match-call:hover { background: var(--orange-dim); }
+
+  footer { padding: 24px; text-align: center; font-size: 12.5px; color: #8A8577; }
+</style>
+</head>
+<body>
+
+<header class="site-header">
+  <img src="assets/logo.svg" alt="Affordable Home" />
+</header>
+
+<main>
+  <div class="stage" aria-live="polite">
+
+    <div class="state" id="state-matching">
+      <div class="spinner" aria-hidden="true"></div>
+      <h1>We're matching you in <span style="white-space:nowrap">real-time...</span></h1>
+      <p class="sub" id="matching-sub">Finding the best local flooring pro in your area.</p>
+    </div>
+
+    <div class="state" id="state-matched" hidden>
+      <div class="check" aria-hidden="true">
+        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+      </div>
+      <h1>You're matched!</h1>
+      <p class="sub" id="matched-sub"></p>
+
+      <div class="match-card">
+        <img class="match-logo" id="match-logo" alt="" hidden />
+        <p class="match-name" id="match-name"></p>
+        <p class="match-note" id="match-note"></p>
+        <a class="match-call" id="match-call" href="#" hidden></a>
+      </div>
+    </div>
+
+  </div>
+</main>
+
+<footer>&copy; 2026 Affordable Home. All rights reserved.</footer>
+
+<script>
+  // ─── MATCH CONFIG ───────────────────────────────────────────────
+  // To use your own server: set MATCH_ENDPOINT. The page will call
+  //   GET {MATCH_ENDPOINT}?zip=90210&first_name=...&(all form fields)
+  // and expects JSON like:
+  //   { "name": "Company Name", "logo": "https://.../logo.png", "phone": "(555) 123-4567" }
+  // "logo" and "phone" are optional. The logo shows at the top of the match card;
+  // use a full-color logo (the page background is off-white). If the call fails or times out,
+  // DEFAULT_MATCH is shown instead.
+  var MATCH_ENDPOINT = '';
+  var MATCH_TIMEOUT_MS = 8000;
+  var MIN_MATCHING_MS = 3000;
+
+  var DEFAULT_MATCH = {
+    name: 'Refloor',
+    logo: 'assets/logos/refloor.webp',
+    phone: ''
+  };
+  // ────────────────────────────────────────────────────────────────
+
+  var params = new URLSearchParams(window.location.search);
+  var zip = (params.get('zip') || '').replace(/\D/g, '').slice(0, 5);
+
+  function $(id) { return document.getElementById(id); }
+
+  function fetchMatch() {
+    if (!MATCH_ENDPOINT) return Promise.resolve(DEFAULT_MATCH);
+    var ctrl = new AbortController();
+    var timer = setTimeout(function () { ctrl.abort(); }, MATCH_TIMEOUT_MS);
+    return fetch(MATCH_ENDPOINT + '?' + params.toString(), { signal: ctrl.signal })
+      .then(function (r) { if (!r.ok) throw new Error('bad status'); return r.json(); })
+      .then(function (data) { return data && data.name ? data : DEFAULT_MATCH; })
+      .catch(function () { return DEFAULT_MATCH; })
+      .then(function (m) { clearTimeout(timer); return m; });
+  }
+
+  function renderMatch(m) {
+    $('match-name').textContent = m.name;
+    $('matched-sub').textContent = 'We found a trusted flooring pro for you' + (zip ? ' in ' + zip : '') + '.';
+    $('match-note').textContent = m.name + ' will contact you shortly to schedule your free, no-obligation estimate.';
+
+    var logo = $('match-logo');
+    if (m.logo) { logo.src = m.logo; logo.alt = m.name; logo.hidden = false; } else { logo.hidden = true; }
+
+    var call = $('match-call');
+    if (m.phone) {
+      call.href = 'tel:' + m.phone.replace(/[^\d+]/g, '');
+      call.textContent = 'Call ' + m.phone;
+      call.hidden = false;
+    } else {
+      call.hidden = true;
+    }
+
+    $('state-matching').hidden = true;
+    $('state-matched').hidden = false;
+  }
+
+  if (zip) $('matching-sub').textContent = 'Finding the best local flooring pro for ' + zip + '.';
+
+  var minDelay = new Promise(function (resolve) { setTimeout(resolve, MIN_MATCHING_MS); });
+  Promise.all([fetchMatch(), minDelay]).then(function (results) { renderMatch(results[0]); });
+</script>
+
+</body>
+</html>
